@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-Loops-Conditionals-Variables", "01-Loops-Conditionals-Variables\01-Loops-Conditionals-Variables.csproj", "{65C5F85A-7490-4340-B731-4DFCDE673FDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65C5F85A-7490-4340-B731-4DFCDE673FDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65C5F85A-7490-4340-B731-4DFCDE673FDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65C5F85A-7490-4340-B731-4DFCDE673FDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65C5F85A-7490-4340-B731-4DFCDE673FDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8EF7F4A4-671D-4FEF-8C3E-572A5C0AB9FC}
+	EndGlobalSection
+EndGlobal
